@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+flagsmith.env
+flagsmith.json
+.flagsmith/
+*.key
+*.pem
+*.token
+credentials.json
+.netrc
+.npmrc
